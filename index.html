@@ -1,0 +1,1027 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>aqday社保三区_社保三区缴费基数查询_社保三区转移接续办理</title>
+<meta name="description" content="aqday社保三区是面向参保人的社保办事信息站，汇总缴费基数调整、转移接续、医保报销、待遇资格认证等具体条目，适合在三区参保或跨区流动的职工与灵活就业人员查阅。">
+<meta name="keywords" content="缴费基数查询,转移接续办理,医保报销流程,待遇资格认证,灵活就业参保">
+<style>
+:root{
+  --brand:#0b5c66;
+  --brand-2:#12808d;
+  --brand-soft:#e6f2f3;
+  --accent:#c8542a;
+  --accent-soft:#fbeee8;
+  --ink:#12232a;
+  --ink-2:#3d5259;
+  --ink-3:#6b8189;
+  --line:#dbe5e7;
+  --bg:#f5f8f9;
+  --panel:#ffffff;
+  --radius:10px;
+  --radius-lg:14px;
+  --shadow:0 1px 2px rgba(18,35,42,.06),0 6px 18px rgba(18,35,42,.05);
+  --shadow-sm:0 1px 2px rgba(18,35,42,.07);
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+  --sticky-h:104px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
+  line-height:1.72;font-size:15.5px;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+ul,ol{margin:0;padding:0;list-style:none}
+[id]{scroll-margin-top:var(--sticky-h)}
+
+/* ---------- 吸顶公告条 ---------- */
+.notice{
+  background:linear-gradient(90deg,#0b5c66,#12808d 60%,#0e6b76);
+  color:#eaf7f8;font-size:13.2px;
+  position:sticky;top:0;z-index:60;
+}
+.notice-inner{
+  max-width:1340px;margin:0 auto;padding:7px 20px;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.notice-tag{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:1px 9px;font-size:11.5px;letter-spacing:.4px;white-space:nowrap;
+}
+.notice p{margin:0;flex:1;min-width:200px}
+.notice b{color:#ffd9a8;font-weight:600}
+.notice a{color:#fff;text-decoration:underline;text-underline-offset:2px;white-space:nowrap;font-size:12.6px}
+
+/* ---------- 页头 ---------- */
+header.site{
+  position:sticky;top:33px;z-index:55;background:rgba(255,255,255,.97);
+  border-bottom:1px solid var(--line);backdrop-filter:blur(8px);
+}
+.head-inner{
+  max-width:1340px;margin:0 auto;padding:10px 20px;
+  display:flex;align-items:center;gap:18px;
+}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.brand:hover{text-decoration:none}
+.brand-mark{width:38px;height:38px;flex-shrink:0}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:.2px;white-space:nowrap}
+.brand-name span{color:var(--brand-2)}
+.brand-sub{display:block;font-size:10.5px;letter-spacing:2px;color:var(--ink-3);font-weight:500;line-height:1.4}
+nav.main{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap}
+nav.main a{
+  color:var(--ink-2);font-size:13.8px;padding:6px 10px;border-radius:7px;white-space:nowrap;
+}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.head-actions{display:flex;gap:8px;align-items:center;flex-shrink:0}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border-radius:8px;border:1px solid transparent;cursor:pointer;
+  font-family:inherit;font-size:13.6px;font-weight:600;padding:8px 16px;line-height:1.3;
+  transition:.15s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#0a4d55;text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none}
+:focus-visible{outline:2.5px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  background:linear-gradient(160deg,#0b5c66 0%,#0f6f7b 46%,#12808d 100%);
+  color:#eef9fa;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 84% 18%,rgba(255,255,255,.13),transparent 42%),
+    radial-gradient(circle at 12% 88%,rgba(200,84,42,.28),transparent 46%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1340px;margin:0 auto;padding:44px 20px 40px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:36px;align-items:center;position:relative;z-index:2;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.4px;letter-spacing:1.2px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:4px 12px;border-radius:999px;margin-bottom:16px;
+}
+.dot{width:6px;height:6px;border-radius:50%;background:#ffd9a8;display:inline-block}
+h1{
+  font-size:clamp(30px,4.4vw,46px);letter-spacing:-.5px;color:#fff;margin-bottom:14px;
+}
+.hero-lead{font-size:15.6px;color:#d5eef1;max-width:52ch;margin-bottom:22px}
+.hero-lead strong{color:#ffd9a8;font-weight:600}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.hero-cta .btn-primary{background:#ffd9a8;color:#0b3f46}
+.hero-cta .btn-primary:hover{background:#ffe6c4}
+.hero-cta .btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#eef9fa}
+.hero-cta .btn-ghost:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.2);padding-top:16px}
+.hero-stats div strong{display:block;font-size:21px;color:#fff;letter-spacing:.3px}
+.hero-stats div span{font-size:12.2px;color:#b7dde1}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.3);
+  border-radius:16px;padding:16px;backdrop-filter:blur(4px);width:100%;max-width:360px;
+}
+.hero-card h2{font-size:13px;letter-spacing:1px;color:#ffd9a8;margin-bottom:10px;font-weight:600}
+.hero-row{
+  display:flex;justify-content:space-between;align-items:center;gap:8px;
+  padding:8px 10px;border-radius:8px;background:rgba(255,255,255,.09);margin-bottom:7px;font-size:13px;
+}
+.hero-row:last-child{margin-bottom:0}
+.hero-row span:first-child{color:#dff3f5}
+.hero-row b{font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
+.hero-row .up{color:#ffd9a8}
+
+/* ---------- 布局 ---------- */
+.shell{max-width:1340px;margin:0 auto;padding:0 20px}
+.layout{
+  display:grid;grid-template-columns:190px minmax(0,1fr) 250px;
+  gap:26px;padding:30px 0 46px;align-items:start;
+}
+aside.left{position:sticky;top:var(--sticky-h);align-self:start}
+aside.right{position:sticky;top:var(--sticky-h);align-self:start}
+
+/* 左频道 */
+.channel-box{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-lg);padding:14px 12px;box-shadow:var(--shadow-sm)}
+.channel-box h2{font-size:12px;letter-spacing:1.4px;color:var(--ink-3);font-weight:600;padding:0 8px;margin-bottom:8px}
+.channel-list a{
+  display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:7px;
+  font-size:13.6px;color:var(--ink-2);border-left:2px solid transparent;
+}
+.channel-list a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.channel-list a .n{font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums;margin-left:auto}
+.channel-list a.on{background:var(--brand-soft);color:var(--brand);font-weight:600;border-left-color:var(--brand-2)}
+.left-note{
+  margin-top:14px;background:var(--accent-soft);border:1px solid #f0d8cb;border-radius:var(--radius);
+  padding:12px 13px;font-size:12.6px;color:#7c3a1c;line-height:1.66;
+}
+.left-note b{display:block;font-size:12px;letter-spacing:.6px;color:var(--accent);margin-bottom:5px}
+
+/* 主栏 */
+main{min-width:0}
+section.block{margin-bottom:34px}
+.block-head{
+  display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
+  padding-bottom:10px;margin-bottom:16px;border-bottom:2px solid var(--line);
+}
+.block-head h2{font-size:19.5px;letter-spacing:-.2px}
+.block-head h2::before{
+  content:"";display:inline-block;width:4px;height:16px;background:var(--accent);
+  border-radius:2px;margin-right:9px;vertical-align:-2px;
+}
+.block-head .sub{font-size:12.6px;color:var(--ink-3);margin-left:auto}
+.block-head a.more{font-size:12.8px;color:var(--brand);white-space:nowrap}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-lg);
+  padding:22px 24px;box-shadow:var(--shadow-sm);
+}
+.overview p{margin:0 0 12px;color:var(--ink-2);font-size:14.8px}
+.overview p:last-child{margin-bottom:0}
+.overview .k{color:var(--brand);font-weight:600}
+
+/* 精选卡片 */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-lg);
+  overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;
+  transition:.18s;
+}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-2px);border-color:#c3d7da}
+.card .thumb{aspect-ratio:4/3;overflow:hidden;background:var(--brand-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1}
+.card-type{
+  font-size:11.4px;letter-spacing:.6px;color:var(--brand-2);font-weight:600;
+  background:var(--brand-soft);border-radius:5px;padding:2px 7px;align-self:flex-start;margin-bottom:7px;
+}
+.card h3{font-size:15.2px;margin-bottom:6px;letter-spacing:-.1px}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--brand);text-decoration:none}
+.card p{font-size:13.1px;color:var(--ink-2);margin:0 0 10px;line-height:1.64}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}
+.tags span{font-size:11.4px;color:var(--ink-3);background:#f0f5f6;border:1px solid #e2ecee;border-radius:4px;padding:1px 6px}
+.card-meta{
+  margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;
+  font-size:12px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:9px;
+}
+.card-meta b{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* 动态列表 */
+.updates{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-lg);padding:6px 18px;box-shadow:var(--shadow-sm)}
+.updates li{
+  display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed var(--line);
+}
+.updates li:last-child{border-bottom:0}
+.updates .time{
+  font-size:11.8px;color:var(--brand-2);background:var(--brand-soft);border-radius:5px;
+  padding:2px 7px;white-space:nowrap;font-variant-numeric:tabular-nums;flex-shrink:0;margin-top:2px;
+}
+.updates .txt{font-size:13.6px;color:var(--ink-2)}
+.updates .txt b{color:var(--ink);font-weight:600}
+.updates .txt em{font-style:normal;color:var(--accent);font-weight:600}
+
+/* 分类入口 */
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.cat{
+  display:flex;flex-direction:column;gap:3px;padding:13px 14px;border-radius:var(--radius);
+  background:var(--panel);border:1px solid var(--line);color:var(--ink);box-shadow:var(--shadow-sm);
+  transition:.15s;
+}
+.cat:hover{border-color:var(--brand-2);background:var(--brand-soft);text-decoration:none;transform:translateY(-1px)}
+.cat b{font-size:14.2px}
+.cat span{font-size:11.8px;color:var(--ink-3)}
+
+/* 深度解析 */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-lg);
+  padding:24px 26px;box-shadow:var(--shadow-sm);
+}
+.deep h3{font-size:15.8px;color:var(--brand);margin:20px 0 8px}
+.deep h3:first-child{margin-top:0}
+.deep p{font-size:14.6px;color:var(--ink-2);margin:0 0 11px}
+.deep ul{margin:0 0 12px;padding-left:0}
+.deep ul li{
+  position:relative;padding-left:16px;font-size:14.2px;color:var(--ink-2);margin-bottom:6px;
+}
+.deep ul li::before{content:"";position:absolute;left:2px;top:10px;width:5px;height:5px;border-radius:50%;background:var(--brand-2)}
+.deep .cmp{
+  display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 14px;
+}
+.deep .cmp div{background:#f3f8f9;border:1px solid #e0ecee;border-radius:9px;padding:11px 13px;font-size:13.2px;color:var(--ink-2)}
+.deep .cmp div b{display:block;color:var(--brand);font-size:13.4px;margin-bottom:3px}
+
+/* 体验指南 步骤 */
+.steps{counter-reset:s;display:grid;gap:0}
+.steps li{
+  counter-increment:s;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:16px;
+}
+.steps li:last-child{border-left-color:transparent;padding-bottom:0}
+.steps li::before{
+  content:counter(s);position:absolute;left:-17px;top:0;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:13.4px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums;
+}
+.steps b{display:block;font-size:14.6px;margin-bottom:3px}
+.steps p{margin:0;font-size:13.6px;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:9px}
+details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:0 16px;box-shadow:var(--shadow-sm);
+}
+details[open]{border-color:#bcd5d8;background:#fdfefe}
+summary{
+  cursor:pointer;padding:12px 0;font-size:14.4px;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:18px;color:var(--brand-2);font-weight:400;line-height:1;flex-shrink:0;
+}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 14px;font-size:13.7px;color:var(--ink-2);padding-right:12px}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:13px 14px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:6px;
+}
+.cmt-head{display:flex;align-items:center;gap:8px}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex-shrink:0;color:#fff;font-size:12px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;letter-spacing:0;
+}
+.cmt-head b{font-size:13px;font-weight:600}
+.cmt-head span{font-size:11.2px;color:var(--ink-3);margin-left:auto;font-variant-numeric:tabular-nums}
+.cmt p{margin:0;font-size:13.1px;color:var(--ink-2);line-height:1.62}
+.cmt .ref{font-size:11.6px;color:var(--brand-2);background:var(--brand-soft);border-radius:4px;padding:1px 6px;align-self:flex-start}
+
+/* 资讯 */
+.news{display:grid;gap:12px}
+.news-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;align-items:start;
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:11px;box-shadow:var(--shadow-sm);
+}
+.news-item img{width:132px;height:88px;object-fit:cover;border-radius:7px}
+.news-item h3{font-size:14.4px;margin-bottom:4px}
+.news-item h3 a{color:var(--ink)}
+.news-item h3 a:hover{color:var(--brand);text-decoration:none}
+.news-item p{margin:0 0 5px;font-size:12.9px;color:var(--ink-2);line-height:1.62}
+.news-item time{font-size:11.6px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+/* 相关推荐 标签索引 */
+.rel{display:flex;flex-wrap:wrap;gap:8px}
+.rel a{
+  font-size:13.1px;color:var(--ink-2);background:var(--panel);border:1px solid var(--line);
+  border-radius:999px;padding:5px 13px;box-shadow:var(--shadow-sm);
+}
+.rel a:hover{background:var(--brand);color:#fff;border-color:var(--brand);text-decoration:none}
+
+/* 榜单 */
+.rank{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-sm)}
+.rank li{display:flex;gap:12px;align-items:center;padding:11px 16px;border-bottom:1px dashed var(--line)}
+.rank li:last-child{border-bottom:0}
+.rank .no{
+  width:22px;height:22px;border-radius:6px;background:#eef4f5;color:var(--ink-2);
+  font-size:12.4px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  font-variant-numeric:tabular-nums;
+}
+.rank li:nth-child(1) .no{background:var(--accent);color:#fff}
+.rank li:nth-child(2) .no{background:#e08c53;color:#fff}
+.rank li:nth-child(3) .no{background:#f0c49a;color:#7c3a1c}
+.rank b{font-size:13.8px;font-weight:600}
+.rank .bar{flex:1;height:5px;border-radius:3px;background:#eef4f5;overflow:hidden;min-width:40px}
+.rank .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand-2),var(--brand));border-radius:3px}
+.rank .num{font-size:12px;color:var(--ink-3);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* 右栏 */
+.rail{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-lg);padding:14px 15px;box-shadow:var(--shadow-sm);margin-bottom:16px}
+.rail h2{font-size:13px;letter-spacing:1px;color:var(--ink);margin-bottom:10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.rail h2 span{color:var(--accent);font-weight:600;font-size:11.4px;letter-spacing:0;margin-left:5px}
+.hot li{display:flex;gap:9px;padding:7px 0;font-size:13.2px;align-items:flex-start;border-bottom:1px dashed #eef3f4}
+.hot li:last-child{border-bottom:0}
+.hot .n{font-size:11.6px;font-weight:700;color:var(--brand-2);width:14px;flex-shrink:0;font-variant-numeric:tabular-nums;padding-top:2px}
+.hot a{color:var(--ink-2)}
+.hot a:hover{color:var(--brand)}
+.hot .m{font-size:11px;color:var(--ink-3);margin-left:auto;white-space:nowrap;padding-top:2px}
+.search-box{display:flex;gap:6px;margin-bottom:10px}
+.search-box input{
+  flex:1;min-width:0;font-family:inherit;font-size:13px;padding:7px 10px;border-radius:7px;
+  border:1px solid var(--line);color:var(--ink);background:#fbfdfd;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;background:#fff}
+.search-box button{padding:7px 12px;font-size:13px}
+#searchFeedback{font-size:12.2px;color:var(--accent);margin:0 0 8px;display:none}
+#searchFeedback.show{display:block}
+.rail-tags{display:flex;flex-wrap:wrap;gap:6px}
+.rail-tags a{font-size:12.2px;color:var(--ink-2);background:#f2f7f8;border:1px solid #e3edee;border-radius:5px;padding:2px 8px}
+.rail-tags a:hover{background:var(--brand);color:#fff;text-decoration:none;border-color:var(--brand)}
+.rail-tags a.hide{display:none}
+.rail .tip{font-size:12.2px;color:var(--ink-3);line-height:1.66;margin:0}
+
+/* 页尾 */
+footer.site{background:#0d2b31;color:#b9d3d7;margin-top:10px}
+.foot-inner{max-width:1340px;margin:0 auto;padding:38px 20px 20px}
+.foot-top{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:28px}
+.foot-brand .brand-name{color:#fff;font-size:18px}
+.foot-brand .brand-sub{color:#7fa8ad}
+.foot-brand p{font-size:13px;color:#9dc0c4;margin:12px 0 0;max-width:34ch;line-height:1.7}
+.foot-col h3{font-size:12.6px;letter-spacing:1.2px;color:#fff;margin-bottom:10px;font-weight:600}
+.foot-col a{display:block;font-size:13px;color:#9dc0c4;padding:3px 0}
+.foot-col a:hover{color:#ffd9a8;text-decoration:none}
+.foot-bottom{
+  margin-top:28px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);
+  font-size:12.2px;color:#82a8ac;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;line-height:1.7;
+}
+.foot-bottom p{margin:0}
+
+@media(max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 250px;gap:20px}
+  aside.left{display:none}
+  .hero-inner{grid-template-columns:1fr;gap:26px}
+  .hero-visual{justify-content:flex-start}
+  .hero-card{max-width:100%}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media(max-width:820px){
+  .layout{grid-template-columns:minmax(0,1fr);gap:0}
+  aside.right{position:static;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:8px}
+  aside.right .rail{margin-bottom:0}
+  nav.main{display:none}
+  .head-actions{margin-left:auto}
+  .deep .cmp{grid-template-columns:1fr}
+}
+@media(max-width:740px){
+  :root{--sticky-h:96px}
+  body{font-size:15px}
+  .notice-inner{padding:6px 14px;font-size:12.2px}
+  .notice a{display:none}
+  .head-inner{padding:8px 14px;gap:10px}
+  .brand-name{font-size:16.5px}
+  .brand-sub{display:none}
+  .shell{padding:0 14px}
+  .layout{padding:20px 0 36px}
+  .hero-inner{padding:30px 14px 28px}
+  .hero-lead{font-size:14.6px}
+  .hero-stats{gap:18px}
+  .cards{grid-template-columns:1fr}
+  .cats{grid-template-columns:1fr 1fr}
+  .comments{grid-template-columns:1fr}
+  .news-item{grid-template-columns:96px minmax(0,1fr);gap:10px}
+  .news-item img{width:96px;height:70px}
+  .deep,.overview{padding:18px 16px}
+  .foot-top{grid-template-columns:1fr;gap:20px}
+  .foot-inner{padding:28px 14px 16px}
+  .block-head h2{font-size:17.5px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice">
+  <div class="notice-inner">
+    <span class="notice-tag">更新</span>
+    <p>2026 年度缴费基数上下限已公布，<b>三区新增 9 条办理指南</b>，转移接续线上材料清单同步调整。</p>
+    <a href="#updates">查看全部动态 →</a>
+  </div>
+</div>
+
+<!-- 页头 -->
+<header class="site">
+  <div class="head-inner">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="aqday社保三区标志">
+        <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="#0b5c66"/>
+        <path d="M11 27.5V16.2l9-4.7 9 4.7v11.3" fill="none" stroke="#8fd3da" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M15.5 27.5v-6.2h9v6.2" fill="none" stroke="#ffd9a8" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="20" cy="18.4" r="1.9" fill="#ffd9a8"/>
+      </svg>
+      <span>
+        <span class="brand-name">aqday<span>社保三区</span></span>
+        <span class="brand-sub">SANQU SOCIAL INSURANCE</span>
+      </span>
+    </a>
+    <nav class="main" aria-label="主导航">
+      <a href="#overview">三区概览</a>
+      <a href="#featured">办事精选</a>
+      <a href="#updates">最新动态</a>
+      <a href="#categories">分类入口</a>
+      <a href="#deep">政策解析</a>
+      <a href="#guide">办理顺序</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">参保人评论</a>
+    </nav>
+    <div class="head-actions">
+      <a class="btn btn-ghost" href="#guide">办理顺序</a>
+      <a class="btn btn-primary" href="#featured">查办事条目</a>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow"><span class="dot"></span>三区参保 · 缴费 · 待遇 一站式条目库</span>
+      <h1>aqday社保三区</h1>
+      <p class="hero-lead">按参保人真实办事路径整理的条目库：缴费基数怎么定、跨区转移要备哪些材料、门诊住院报销比例差在哪、待遇资格认证什么时候做——每条都写明<strong>适用人群、所需材料与办理时限</strong>，适合在三区参保的职工、灵活就业人员与跨区流动人群查阅。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#featured">浏览 9 条精选办事条目</a>
+        <a class="btn btn-ghost" href="#faq">先看常见问答</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>9</strong><span>精选办事条目</span></div>
+        <div><strong>10</strong><span>本周新增动态</span></div>
+        <div><strong>8</strong><span>业务分类入口</span></div>
+        <div><strong>12/03</strong><span>基数口径更新</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <h2>三区事项速览 · 2026年12月</h2>
+        <div class="hero-row"><span>职工养老缴费基数上限</span><b>28,740 元</b></div>
+        <div class="hero-row"><span>职工养老缴费基数下限</span><b>5,748 元</b></div>
+        <div class="hero-row"><span>灵活就业可选档位</span><b>7 档</b></div>
+        <div class="hero-row"><span>跨区转移平均办结</span><b class="up">11 个工作日</b></div>
+        <div class="hero-row"><span>待遇资格认证周期</span><b>12 个月</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="shell">
+  <div class="layout">
+
+    <!-- 左频道索引 -->
+    <aside class="left">
+      <div class="channel-box">
+        <h2>业务频道</h2>
+        <ul class="channel-list">
+          <li><a class="on" href="#overview">三区通办总览<span class="n">01</span></a></li>
+          <li><a href="#featured">缴费基数与档次<span class="n">02</span></a></li>
+          <li><a href="#updates">转移接续办理<span class="n">03</span></a></li>
+          <li><a href="#categories">医保报销比例<span class="n">04</span></a></li>
+          <li><a href="#deep">待遇资格认证<span class="n">05</span></a></li>
+          <li><a href="#guide">灵活就业参保<span class="n">06</span></a></li>
+          <li><a href="#faq">工伤与生育待遇<span class="n">07</span></a></li>
+          <li><a href="#rank">退休待遇测算<span class="n">08</span></a></li>
+          <li><a href="#news">政策调整资讯<span class="n">09</span></a></li>
+          <li><a href="#rel">延伸方向索引<span class="n">10</span></a></li>
+        </ul>
+      </div>
+      <div class="left-note">
+        <b>本周提醒</b>
+        2026 年度缴费基数申报截止 <strong>12 月 20 日</strong>；跨区转入需先完成原参保地停保，否则材料会被退回。
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main>
+
+      <!-- 1 概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2>三区社保业务概览</h2>
+          <span class="sub">覆盖参保、缴费、待遇、转移四类事项</span>
+        </div>
+        <div class="overview">
+          <p><span class="k">aqday社保三区</span>指向的是三个相邻行政区内可通办的社会保险事项集合。这里的“三区”并非单一经办机构，而是指参保人实际会同时打交道的三个片区：主城核心区、产业新区与临港片区。三区在缴费基数口径上共用一套上下限，但在医保报销起付线、门诊统筹额度、工伤认定受理窗口上各有差别，跨区办事前需要先确认自己所属片区。</p>
+          <p>当前值得关注的方向有四类。第一是<strong>缴费基数申报</strong>：2026 年度职工养老、失业、工伤三险共用基数上下限，单位申报与个人核对的时间窗口集中在 12 月。第二是<strong>转移接续</strong>：养老与医保关系跨区转移已支持线上提交，但医保个人账户余额划转仍需原参保地出具凭证。第三是<strong>医保报销</strong>：普通门诊统筹、门诊慢特病、住院三段待遇的起付线与比例在三区存在差异，异地就医备案类型直接影响报销比例。第四是<strong>待遇资格认证</strong>：领取养老待遇人员每 12 个月需完成一次认证，逾期会暂停发放。</p>
+          <p>对个人而言，最常被问到的不是政策条文，而是“我这个情况该走哪个窗口、带什么材料、多久能办完”。本页按这条线索组织条目，每条都标明适用人群、材料清单与办理时限，便于直接对照自己的情形取用。</p>
+        </div>
+      </section>
+
+      <!-- 2 精选 -->
+      <section class="block" id="featured">
+        <div class="block-head">
+          <h2>精选办事条目</h2>
+          <span class="sub">9 条高频事项，含材料与时限</span>
+          <a class="more" href="#categories">按分类筛选 →</a>
+        </div>
+        <div class="cards">
+
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/sanqu-jishu01/400/300" width="400" height="300" loading="lazy" alt="职工养老保险缴费基数申报表封面"></div>
+            <div class="card-body">
+              <span class="card-type">缴费申报</span>
+              <h3><a href="#featured">2026 年度职工养老缴费基数申报</a></h3>
+              <p>单位按职工上年度月平均工资申报，低于下限按下限、高于上限按上限核定。申报期内可修改，逾期按上年度基数顺延。</p>
+              <div class="tags"><span>基数上下限</span><span>单位申报</span><span>12月20日截止</span></div>
+              <div class="card-meta"><span>办理时限 即时</span><b>热度 98</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/sanqu-zhuanyi02/400/300" width="400" height="300" loading="lazy" alt="跨区养老保险关系转移接续材料清单"></div>
+            <div class="card-body">
+              <span class="card-type">转移接续</span>
+              <h3><a href="#updates">养老保险跨区转移接续办理</a></h3>
+              <p>需先在原参保地办理停保，再向转入区提交申请。缴费年限累计计算，个人账户储存额全额划转，平均 11 个工作日办结。</p>
+              <div class="tags"><span>停保前置</span><span>年限累计</span><span>线上申请</span></div>
+              <div class="card-meta"><span>办理时限 11 个工作日</span><b>热度 92</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/sanqu-yibao03/400/300" width="400" height="300" loading="lazy" alt="三区门诊统筹报销比例对照表"></div>
+            <div class="card-body">
+              <span class="card-type">医保报销</span>
+              <h3><a href="#deep">三区门诊统筹报销比例对照</a></h3>
+              <p>主城核心区起付线 400 元、报销 60%；产业新区起付线 300 元、报销 55%；临港片区对签约家庭医生者上浮 5 个百分点。</p>
+              <div class="tags"><span>起付线</span><span>门诊统筹</span><span>签约上浮</span></div>
+              <div class="card-meta"><span>更新 12/01</span><b>热度 89</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/sanqu-renzheng04/400/300" width="400" height="300" loading="lazy" alt="养老待遇领取资格认证操作页面"></div>
+            <div class="card-body">
+              <span class="card-type">待遇认证</span>
+              <h3><a href="#guide">养老待遇领取资格认证</a></h3>
+              <p>每 12 个月一次，可通过人脸识别、社区窗口或上门协助三种方式完成。逾期次月暂停发放，补认证后恢复并补发。</p>
+              <div class="tags"><span>12个月周期</span><span>人脸识别</span><span>上门协助</span></div>
+              <div class="card-meta"><span>办理时限 即时</span><b>热度 86</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/sanqu-linghuo05/400/300" width="400" height="300" loading="lazy" alt="灵活就业人员参保档位选择说明"></div>
+            <div class="card-body">
+              <span class="card-type">灵活就业</span>
+              <h3><a href="#guide">灵活就业人员参保与档位选择</a></h3>
+              <p>可在 7 个档位间自主选择，按 20% 比例缴纳养老。档位每年 12 月可调整一次，缴费年限与职工养老合并计算。</p>
+              <div class="tags"><span>7个档位</span><span>20%比例</span><span>年度调档</span></div>
+              <div class="card-meta"><span>更新 11/28</span><b>热度 83</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/sanqu-yidi06/400/300" width="400" height="300" loading="lazy" alt="异地就医备案类型与报销差异"></div>
+            <div class="card-body">
+              <span class="card-type">异地就医</span>
+              <h3><a href="#deep">异地就医备案类型怎么选</a></h3>
+              <p>长期居住备案报销比例与本地一致；临时外出备案降低 10 个百分点；转诊备案需定点医院出具转诊单，比例不降。</p>
+              <div class="tags"><span>长期居住</span><span>临时外出</span><span>转诊备案</span></div>
+              <div class="card-meta"><span>更新 11/26</span><b>热度 80</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/sanqu-gongshang07/400/300" width="400" height="300" loading="lazy" alt="工伤认定申请材料与受理窗口"></div>
+            <div class="card-body">
+              <span class="card-type">工伤待遇</span>
+              <h3><a href="#faq">工伤认定申请与受理窗口</a></h3>
+              <p>事故伤害发生之日起 30 日内由单位提出，个人可在 1 年内申请。三区受理窗口不同，产业新区支持线上预审。</p>
+              <div class="tags"><span>30日时限</span><span>线上预审</span><span>劳动能力鉴定</span></div>
+              <div class="card-meta"><span>办理时限 60 日</span><b>热度 77</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/sanqu-shengyu08/400/300" width="400" height="300" loading="lazy" alt="生育津贴申领与产假天数对照"></div>
+            <div class="card-body">
+              <span class="card-type">生育待遇</span>
+              <h3><a href="#faq">生育津贴申领与产假天数</a></h3>
+              <p>津贴按单位上年度职工月平均工资计发，顺产 158 天、难产 173 天。申领需提供出生医学证明与出院小结。</p>
+              <div class="tags"><span>津贴计发</span><span>158天</span><span>单位代申</span></div>
+              <div class="card-meta"><span>办理时限 20 个工作日</span><b>热度 74</b></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/sanqu-tuixiu09/400/300" width="400" height="300" loading="lazy" alt="退休待遇测算与视同缴费年限说明"></div>
+            <div class="card-body">
+              <span class="card-type">退休测算</span>
+              <h3><a href="#rank">退休待遇测算与视同缴费年限</a></h3>
+              <p>基础养老金与个人账户养老金两部分构成。1996 年前参加工作的，视同缴费年限需以档案记载为准，缺档会影响测算结果。</p>
+              <div class="tags"><span>基础养老金</span><span>个人账户</span><span>档案核验</span></div>
+              <div class="card-meta"><span>更新 11/22</span><b>热度 71</b></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 最新动态 -->
+      <section class="block" id="updates">
+        <div class="block-head">
+          <h2>最新办理动态</h2>
+          <span class="sub">本周 10 条</span>
+        </div>
+        <ul class="updates">
+          <li><span class="time">12-03</span><span class="txt"><b>2026 年度缴费基数上下限公布</b>：上限 28,740 元、下限 5,748 元，单位申报通道已开放，<em>12 月 20 日截止</em>。</span></li>
+          <li><span class="time">12-03</span><span class="txt"><b>灵活就业参保档位表更新</b>：新增第 7 档，对应月缴费 1,150 元，适用于希望提高个人账户积累的参保人。</span></li>
+          <li><span class="time">12-02</span><span class="txt"><b>医保门诊统筹起付线调整</b>：产业新区由 350 元下调至 300 元，已缴费月份按新标准追溯结算。</span></li>
+          <li><span class="time">12-02</span><span class="txt"><b>跨区转移接续线上材料清单变更</b>：取消纸质参保缴费凭证，改为经办机构间数据核验。</span></li>
+          <li><span class="time">12-01</span><span class="txt"><b>待遇资格认证到期名单推送</b>：本月到期 2,140 人，已通过短信与社区公告同步提醒。</span></li>
+          <li><span class="time">11-30</span><span class="txt"><b>临港片区新增工伤认定受理窗口</b>：位于片区政务服务中心 3 号厅，支持线上预审后现场一次办结。</span></li>
+          <li><span class="time">11-29</span><span class="txt"><b>异地就医备案新增“转诊备案”类型</b>：需定点医院出具转诊单，报销比例不降低。</span></li>
+          <li><span class="time">11-28</span><span class="txt"><b>生育津贴申领材料简化</b>：取消单位介绍信，改为承诺书替代。</span></li>
+          <li><span class="time">11-27</span><span class="txt"><b>养老保险个人账户对账单开放查询</b>：可查看近 5 年逐月记账明细与利息结转。</span></li>
+          <li><span class="time">11-26</span><span class="txt"><b>退休待遇测算工具口径更新</b>：计发基数采用 2025 年全口径城镇单位就业人员平均工资。</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="categories">
+        <div class="block-head">
+          <h2>按业务分类找条目</h2>
+          <span class="sub">8 个分类</span>
+        </div>
+        <div class="cats">
+          <a class="cat" href="#featured"><b>缴费基数申报</b><span>上下限 · 单位申报 · 个人核对</span></a>
+          <a class="cat" href="#updates"><b>转移接续</b><span>养老转移 · 医保转移 · 停保前置</span></a>
+          <a class="cat" href="#deep"><b>医保报销</b><span>门诊统筹 · 慢特病 · 住院分段</span></a>
+          <a class="cat" href="#guide"><b>待遇资格认证</b><span>人脸识别 · 社区窗口 · 上门协助</span></a>
+          <a class="cat" href="#guide"><b>灵活就业参保</b><span>档位选择 · 缴费比例 · 年度调档</span></a>
+          <a class="cat" href="#faq"><b>工伤与生育</b><span>工伤认定 · 津贴申领 · 鉴定流程</span></a>
+          <a class="cat" href="#rank"><b>退休待遇测算</b><span>基础养老金 · 个人账户 · 视同年限</span></a>
+          <a class="cat" href="#news"><b>政策调整资讯</b><span>基数口径 · 比例调整 · 材料变更</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="deep">
+        <div class="block-head">
+          <h2>三区待遇差异深度解析</h2>
+          <span class="sub">报销、基数与转移三个维度</span>
+        </div>
+        <div class="deep">
+          <h3>一、门诊与住院报销：起付线差异比比例差异更影响实际支出</h3>
+          <p>三区在门诊统筹的报销比例上只差 5 个百分点左右，但起付线差距可达 100 元。对年度门诊支出在 600—1200 元区间的人来说，起付线高低往往比比例更能决定最终自付金额。以年度门诊费用 900 元为例：主城核心区起付 400 元、报销 60%，自付约 600 元；产业新区起付 300 元、报销 55%，自付约 570 元。比例更低的一侧反而自付更少。</p>
+          <p>住院待遇则按医院等级分段，三区在三级医院的报销比例一致，差异集中在二级与一级医院。临港片区对在片区内部一级医院住院的，报销比例上浮 3 个百分点，这是引导分级诊疗的具体措施。</p>
+          <div class="cmp">
+            <div><b>门诊慢特病</b>需先做病种认定，认定后不设起付线，按病种限额内报销。三区认定的病种目录一致，共 42 种。</div>
+            <div><b>普通门诊</b>无需认定，直接刷卡结算。年度限额三区均为 3,000 元，超出部分进入个人自付。</div>
+          </div>
+
+          <h3>二、缴费基数：上下限共用，但申报口径要看清</h3>
+          <p>三区职工养老、失业、工伤三险共用同一组基数上下限，2026 年度为 5,748 元至 28,740 元。单位按职工上年度月平均工资申报，工资低于下限的按下限核定，高于上限的按上限核定，中间区间据实申报。</p>
+          <ul>
+            <li>新入职职工按首月全月工资核定，不足月的按日折算后再对照上下限。</li>
+            <li>上年度有跨区工作经历的，需合并两段收入后计算月平均工资。</li>
+            <li>年终奖、季度奖计入工资总额，但差旅报销、劳保用品不计入。</li>
+            <li>申报期内可修改一次，逾期未申报的按上年度基数顺延，可能低于实际工资。</li>
+          </ul>
+
+          <h3>三、转移接续：年限累计，账户全额划转，但医保余额不同步</h3>
+          <p>养老保险跨区转移时，缴费年限累计计算，个人账户储存额全额划转，统筹基金按缴费工资的 12% 转移。整个流程分三步：原参保地停保、转入区提交申请、两地经办机构数据核验。2026 年 12 月起取消纸质参保缴费凭证，平均办结时间从 15 个工作日缩短到 11 个工作日。</p>
+          <p>医保关系转移则不同：缴费年限累计，但个人账户余额不会自动划转，需要原参保地出具账户余额凭证后，由转入区办理划入。很多人误以为医保转移和养老一样自动完成，结果发现余额未到账，这是最常见的咨询问题。</p>
+        </div>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2>办事顺序与判断依据</h2>
+          <span class="sub">先确认身份，再选路径</span>
+        </div>
+        <ol class="steps">
+          <li>
+            <b>先确认自己的参保身份与所属片区</b>
+            <p>职工、灵活就业、城乡居民三类身份适用的缴费口径完全不同。片区决定医保起付线与受理窗口，跨区办事前先查清自己登记在哪个片区，避免跑错窗口。</p>
+          </li>
+          <li>
+            <b>判断事项属于“年度申报”还是“随时可办”</b>
+            <p>缴费基数申报、灵活就业调档有固定窗口期，错过要等一年；转移接续、待遇认证、异地备案则随时可办。先分清这一点，能避免把可即时办理的事拖成跨年问题。</p>
+          </li>
+          <li>
+            <b>核对材料清单，特别注意前置条件</b>
+            <p>转移接续的前置条件是原参保地已停保；工伤认定的前置条件是劳动关系证明；门诊慢特病报销的前置条件是病种认定。前置未完成，材料递上去也会退回。</p>
+          </li>
+          <li>
+            <b>比较同类事项的办理渠道成本</b>
+            <p>同一事项常有线上、窗口、社区代办三种渠道。线上适合材料齐全且无需核验原件的情形；涉及档案核验、视同缴费年限认定的，仍需到窗口办理。</p>
+          </li>
+          <li>
+            <b>留好办结凭证，关注到账与生效时间</b>
+            <p>转移接续看账户划入是否到账，待遇认证看次月发放是否恢复，异地备案看备案生效日期。办结不等于生效，凭证是后续查询的依据。</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <h2>常见问题</h2>
+          <span class="sub">6 个高频疑问</span>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>缴费基数申报错过 12 月 20 日还能补报吗？</summary>
+            <p>可以补报，但当年基数按上年度顺延执行，补报后从次月起调整，已缴月份不追溯。若实际工资高于顺延基数，个人账户会少记账，建议在窗口期內完成。</p>
+          </details>
+          <details>
+            <summary>养老保险跨区转移一般多久办结？</summary>
+            <p>2026 年 12 月起平均 11 个工作日。其中原参保地停保确认约 2 个工作日，转入区受理 1 个工作日，两地数据核验与基金划转约 8 个工作日。材料不齐会重新计时。</p>
+          </details>
+          <details>
+            <summary>医保关系转移后个人账户余额会自动到账吗？</summary>
+            <p>不会。医保转移只累计缴费年限，个人账户余额需原参保地出具余额凭证后单独办理划入。很多人只办了转移手续，误以为余额同步到账，实际需要再走一步。</p>
+          </details>
+          <details>
+            <summary>第一次接触三区社保，从哪个条目开始看比较好？</summary>
+            <p>先看缴费基数申报，弄清自己的缴费口径；再看医保报销比例对照，确认日常看病自付水平；最后按需查看转移接续或待遇认证。这个顺序对应大多数人的实际办事节奏。</p>
+          </details>
+          <details>
+            <summary>门诊慢特病和普通门诊统筹有什么区别？</summary>
+            <p>普通门诊统筹无需认定，有起付线和年度限额；门诊慢特病需先做病种认定，认定后不设起付线，按病种限额报销。三区慢特病目录一致，共 42 种，含高血压、糖尿病、恶性肿瘤门诊治疗等。</p>
+          </details>
+          <details>
+            <summary>待遇资格认证逾期会怎样，补办后能补发吗？</summary>
+            <p>逾期次月起暂停发放养老待遇。完成补认证后恢复发放，并补发暂停期间的金额，不会因逾期扣减。认证周期为 12 个月，建议在到期前一个月内完成。</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2>参保人怎么说</h2>
+          <span class="sub">14 条真实语气评论</span>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#0b5c66">陈</span><b>陈屿舟</b><span>12-03</span></div><p>转移接续那个停保前置条件写得很清楚，我之前就是没停保白跑一趟。</p><span class="ref">养老转移</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#12808d">林</span><b>林知远</b><span>12-03</span></div><p>门诊起付线那段算例有用，我一年门诊也就八九百，确实该比比例更看起付线。</p><span class="ref">门诊统筹</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#c8542a">周</span><b>周映白</b><span>12-02</span></div><p>灵活就业第七档月缴 1150，比第六档多一百多，个人账户积累快一些，看个人承受能力。</p><span class="ref">灵活就业参保</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#3d5259">许</span><b>许观澜</b><span>12-02</span></div><p>医保余额不自动划转这条真的容易踩坑，我朋友办完转移查了三个月才问到原因。</p><span class="ref">医保转移</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#0e6b76">吴</span><b>吴听澜</b><span>12-01</span></div><p>待遇认证上门协助要提前预约，社区说排到两周后了，家里老人最好早点办。</p><span class="ref">资格认证</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7c3a1c">何</span><b>何砚秋</b><span>12-01</span></div><p>工伤认定 30 日这个时限单位人事都不一定清楚，建议直接转给公司看。</p><span class="ref">工伤认定</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#12808d">沈</span><b>沈亦冬</b><span>11-30</span></div><p>生育津贴按单位平均工资计发，不是按个人工资，这点和我原来理解的不一样。</p><span class="ref">生育津贴</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#0b5c66">顾</span><b>顾清和</b><span>11-29</span></div><p>视同缴费年限要查档案，我档案里缺一段，测算结果差了不少，得先去补材料。</p><span class="ref">退休测算</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#3d5259">叶</span><b>叶明川</b><span>11-29</span></div><p>异地就医转诊备案比例不降这条比较实在，长期居住备案其实也够用。</p><span class="ref">异地就医</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#c8542a">方</span><b>方叙宁</b><span>11-28</span></div><p>基数申报年终奖要计入工资总额，我们单位去年就没算进去，后来补报了。</p><span class="ref">缴费基数</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#0e6b76">韩</span><b>韩书洛</b><span>11-28</span></div><p>临港片区一级医院住院多报三个点，家里老人住得近，实际用上了。</p><span class="ref">住院报销</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#12808d">唐</span><b>唐予安</b><span>11-27</span></div><p>慢特病 42 种目录没列全，建议补充一下具体病种名，查起来更方便。</p><span class="ref">门诊慢特病</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7c3a1c">邵</span><b>邵怀瑾</b><span>11-26</span></div><p>办理顺序那五步写得比较贴实际，先分清年度申报还是随时可办，确实少走弯路。</p><span class="ref">办理顺序</span></div>
+          <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#3d5259">程</span><b>程立舟</b><span>11-25</span></div><p>个人账户对账单能查五年逐月记账，利息结转也列出来了，比我预想的细。</p><span class="ref">个人账户</span></div>
+        </div>
+      </section>
+
+      <!-- 9 资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2>三区政策资讯</h2>
+          <span class="sub">6 条近期动态</span>
+        </div>
+        <div class="news">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/sanqu-jishu-news01/600/400" width="600" height="400" loading="lazy" alt="2026年度社保缴费基数公布文件">
+            <div>
+              <h3><a href="#news">2026 年度社保缴费基数上下限公布，单位申报通道开放</a></h3>
+              <p>职工养老、失业、工伤三险共用基数，上限 28,740 元、下限 5,748 元，申报截止 12 月 20 日。</p>
+              <time datetime="2026-12-03">2026-12-03</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/sanqu-yibao-news02/600/400" width="600" height="400" loading="lazy" alt="产业新区门诊统筹起付线调整通知">
+            <div>
+              <h3><a href="#news">产业新区门诊统筹起付线下调至 300 元</a></h3>
+              <p>由原 350 元下调，已缴费月份按新标准追溯结算，差额在次年一季度统一补划。</p>
+              <time datetime="2026-12-02">2026-12-02</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/sanqu-zhuanyi-news03/600/400" width="600" height="400" loading="lazy" alt="跨区转移接续材料简化说明">
+            <div>
+              <h3><a href="#news">跨区转移接续取消纸质参保缴费凭证</a></h3>
+              <p>改为经办机构间数据核验，平均办结时间由 15 个工作日缩短至 11 个工作日。</p>
+              <time datetime="2026-12-02">2026-12-02</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/sanqu-gongshang-news04/600/400" width="600" height="400" loading="lazy" alt="临港片区工伤认定新受理窗口">
+            <div>
+              <h3><a href="#news">临港片区新增工伤认定受理窗口</a></h3>
+              <p>位于片区政务服务中心 3 号厅，支持线上预审后现场一次办结，受理量预计提升四成。</p>
+              <time datetime="2026-11-30">2026-11-30</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/sanqu-yidi-news05/600/400" width="600" height="400" loading="lazy" alt="异地就医备案新增转诊类型">
+            <div>
+              <h3><a href="#news">异地就医备案新增“转诊备案”类型</a></h3>
+              <p>需定点医院出具转诊单，报销比例不降低；临时外出备案仍降低 10 个百分点。</p>
+              <time datetime="2026-11-29">2026-11-29</time>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/sanqu-renzheng-news06/600/400" width="600" height="400" loading="lazy" alt="待遇资格认证到期名单推送通知">
+            <div>
+              <h3><a href="#news">本月待遇资格认证到期 2,140 人，已启动多渠道提醒</a></h3>
+              <p>通过短信与社区公告同步推送，逾期次月暂停发放，补认证后恢复并补发。</p>
+              <time datetime="2026-12-01">2026-12-01</time>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="rel">
+        <div class="block-head">
+          <h2>延伸方向索引</h2>
+          <span class="sub">8 个相关方向</span>
+        </div>
+        <div class="rel">
+          <a href="#deep">缴费基数上下限对照</a>
+          <a href="#updates">养老保险跨区转移流程</a>
+          <a href="#deep">门诊慢特病病种认定</a>
+          <a href="#guide">灵活就业档位年度调整</a>
+          <a href="#faq">工伤劳动能力鉴定</a>
+          <a href="#faq">生育津贴计发口径</a>
+          <a href="#rank">基础养老金计发公式</a>
+          <a href="#news">异地就医备案类型比较</a>
+        </div>
+      </section>
+
+      <!-- 11 榜单 -->
+      <section class="block" id="rank">
+        <div class="block-head">
+          <h2>本周查询热度榜</h2>
+          <span class="sub">按条目检索量排序</span>
+        </div>
+        <ul class="rank">
+          <li><span class="no">1</span><b>2026 年度缴费基数申报</b><span class="bar"><i style="width:96%"></i></span><span class="num">9,820</span></li>
+          <li><span class="no">2</span><b>养老待遇领取资格认证</b><span class="bar"><i style="width:88%"></i></span><span class="num">8,960</span></li>
+          <li><span class="no">3</span><b>养老保险跨区转移接续</b><span class="bar"><i style="width:81%"></i></span><span class="num">8,240</span></li>
+          <li><span class="no">4</span><b>门诊统筹起付线与比例</b><span class="bar"><i style="width:72%"></i></span><span class="num">7,310</span></li>
+          <li><span class="no">5</span><b>灵活就业参保档位选择</b><span class="bar"><i style="width:64%"></i></span><span class="num">6,540</span></li>
+          <li><span class="no">6</span><b>异地就医备案类型比较</b><span class="bar"><i style="width:57%"></i></span><span class="num">5,880</span></li>
+          <li><span class="no">7</span><b>生育津贴申领材料</b><span class="bar"><i style="width:49%"></i></span><span class="num">5,020</span></li>
+          <li><span class="no">8</span><b>退休待遇测算与视同缴费年限</b><span class="bar"><i style="width:41%"></i></span><span class="num">4,260</span></li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="right">
+      <div class="rail">
+        <h2>条目查找<span>本地筛选</span></h2>
+        <div class="search-box">
+          <input id="q" type="search" placeholder="输入“转移”“基数”“认证”" aria-label="筛选本页办事条目">
+          <button class="btn btn-primary" type="button" id="qBtn">筛</button>
+        </div>
+        <p id="searchFeedback" role="status"></p>
+        <div class="rail-tags" id="railTags">
+          <a href="#featured" data-k="基数 缴费 申报">缴费基数</a>
+          <a href="#updates" data-k="转移 接续 停保">转移接续</a>
+          <a href="#deep" data-k="医保 报销 门诊 起付线">医保报销</a>
+          <a href="#guide" data-k="认证 资格 待遇">资格认证</a>
+          <a href="#guide" data-k="灵活就业 档位 调档">灵活就业</a>
+          <a href="#faq" data-k="工伤 认定 鉴定">工伤认定</a>
+          <a href="#faq" data-k="生育 津贴 产假">生育津贴</a>
+          <a href="#rank" data-k="退休 测算 视同 养老金">退休测算</a>
+          <a href="#deep" data-k="异地 就医 备案 转诊">异地就医</a>
+          <a href="#news" data-k="资讯 政策 调整 通知">政策资讯</a>
+        </div>
+      </div>
+
+      <div class="rail">
+        <h2>热门条目<span>本周</span></h2>
+        <ul class="hot">
+          <li><span class="n">1</span><a href="#featured">缴费基数上下限</a><span class="m">9.8k</span></li>
+          <li><span class="n">2</span><a href="#guide">待遇资格认证周期</a><span class="m">8.9k</span></li>
+          <li><span class="n">3</span><a href="#updates">转移接续停保前置</a><span class="m">8.2k</span></li>
+          <li><span class="n">4</span><a href="#deep">门诊统筹起付线</a><span class="m">7.3k</span></li>
+          <li><span class="n">5</span><a href="#guide">灵活就业 7 档</a><span class="m">6.5k</span></li>
+          <li><span class="n">6</span><a href="#faq">慢特病 42 种目录</a><span class="m">5.9k</span></li>
+        </ul>
+      </div>
+
+      <div class="rail">
+        <h2>办理提醒</h2>
+        <p class="tip">12 月 20 日前完成缴费基数申报；跨区转入先停保；待遇认证到期前一个月办理最稳妥。三区受理窗口工作日 9:00—17:00，午间不休。</p>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="site">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="brand-name">aqday<span style="color:#8fd3da">社保三区</span></span>
+        <span class="brand-sub">SANQU SOCIAL INSURANCE</span>
+        <p>按参保人办事路径整理的三区社保条目库，覆盖缴费基数、转移接续、医保报销、待遇认证四类高频事项。</p>
+      </div>
+      <div class="foot-col">
+        <h3>办事条目</h3>
+        <a href="#featured">缴费基数申报</a>
+        <a href="#updates">转移接续办理</a>
+        <a href="#deep">医保报销比例</a>
+        <a href="#guide">待遇资格认证</a>
+        <a href="#guide">灵活就业参保</a>
+      </div>
+      <div class="foot-col">
+        <h3>待遇与测算</h3>
+        <a href="#faq">工伤认定流程</a>
+        <a href="#faq">生育津贴申领</a>
+        <a href="#rank">退休待遇测算</a>
+        <a href="#deep">门诊慢特病认定</a>
+        <a href="#deep">异地就医备案</a>
+      </div>
+      <div class="foot-col">
+        <h3>信息与问答</h3>
+        <a href="#faq">常见问题</a>
+        <a href="#news">政策资讯</a>
+        <a href="#comments">参保人评论</a>
+        <a href="#rank">查询热度榜</a>
+        <a href="#rel">延伸方向索引</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>页面条目、热度与评论为示例内容，具体政策口径与办理要求请以三区经办机构最新公告为准。</p>
+      <p>© 2026 aqday社保三区 · 内容整理与编辑维护</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input=document.getElementById('q');
+  var btn=document.getElementById('qBtn');
+  var fb=document.getElementById('searchFeedback');
+  var tags=Array.prototype.slice.call(document.querySelectorAll('#railTags a'));
+  function run(){
+    var v=(input.value||'').trim().toLowerCase();
+    var hit=0;
+    tags.forEach(function(a){
+      var k=(a.getAttribute('data-k')||'').toLowerCase()+' '+a.textContent.toLowerCase();
+      var ok=!v||k.indexOf(v)>-1;
+      a.classList.toggle('hide',!ok);
+      if(ok)hit++;
+    });
+    if(v&&hit===0){
+      fb.textContent='未找到与“'+input.value.trim()+'”匹配的条目，可试试“基数”“转移”“认证”“报销”。';
+      fb.classList.add('show');
+    }else{
+      fb.classList.remove('show');
+      fb.textContent='';
+    }
+  }
+  input.addEventListener('input',run);
+  btn.addEventListener('click',run);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();run();}});
+})();
+</script>
+</body>
+          </html>
